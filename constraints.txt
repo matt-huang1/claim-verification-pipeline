@@ -11,7 +11,7 @@ pypdf==6.14.2
 python-dotenv==1.2.2
 rapidfuzz==3.14.5
 requests==2.34.2
-tavily-python==0.7.26
+tavily-python==0.7.27
 
 # Dev/CI tooling (the [dev] extra)
 black==26.5.1
