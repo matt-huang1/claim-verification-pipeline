@@ -7,7 +7,7 @@
 #
 # Direct runtime dependencies
 openai==2.48.0
-pypdf==6.14.2
+pypdf==6.15.0
 python-dotenv==1.2.2
 rapidfuzz==3.14.5
 requests==2.34.2
